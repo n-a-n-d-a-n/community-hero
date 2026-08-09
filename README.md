@@ -34,7 +34,7 @@
 
 ## Problem Statement (PS2: Community Hero)
 
-Civic issues - potholes, garbage accumulation, broken streetlights, waterlogging, damaged signage — go unreported or under-reported because the process is tedious: citizens don't know who to contact, duplicate complaints flood municipal systems with no deduplication, and there's no visibility into whether anything is actually being done. Issues sit unresolved for weeks with no accountability loop.
+Civic issues - potholes, garbage accumulation, broken streetlights, waterlogging, damaged signage - go unreported or under-reported because the process is tedious: citizens don't know who to contact, duplicate complaints flood municipal systems with no deduplication, and there's no visibility into whether anything is actually being done. Issues sit unresolved for weeks with no accountability loop.
 
 ## Solution Overview
 
