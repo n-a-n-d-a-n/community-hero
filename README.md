@@ -4,7 +4,7 @@
 
 ### Hyperlocal Civic Issue Reporting & Autonomous Triage Platform
 
-**Vibe2Ship Hackathon — Solo Submission by Nandan Kabra**
+**Vibe2Ship Hackathon - Solo Submission by Nandan Kabra**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Built with Gemini](https://img.shields.io/badge/AI-Gemini%202.5%20Flash-4285F4)
