@@ -38,7 +38,7 @@ Civic issues - potholes, garbage accumulation, broken streetlights, waterlogging
 
 ## Solution Overview
 
-Community Hero turns issue reporting into a one-tap action and replaces a static complaint form with an **autonomous AI triage pipeline**. A citizen photographs a problem, and from that single photo the system classifies it, checks for duplicates, routes it to the correct department, tracks it through resolution, and — without any human intervention — escalates it automatically if it breaches its SLA window.
+Community Hero turns issue reporting into a one-tap action and replaces a static complaint form with an **autonomous AI triage pipeline**. A citizen photographs a problem, and from that single photo the system classifies it, checks for duplicates, routes it to the correct department, tracks it through resolution, and without any human intervention escalates it automatically if it breaches its SLA window.
 
 The core differentiator is that this isn't a chatbot wrapper. It's a multi-stage agentic pipeline where each stage hands structured state to the next.
 
