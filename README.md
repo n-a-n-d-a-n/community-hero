@@ -104,7 +104,6 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
 ## Author
 
 **Nandan Kabra**
-- GitHub: [@n-a-n-d-a-n](https://github.com/n-a-n-d-a-n)
 
 ---
 
