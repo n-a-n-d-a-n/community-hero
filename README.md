@@ -54,7 +54,7 @@ Photo Upload → Vision Classification Agent → Deduplication Agent
 | Vision Classification | Gemini 2.5 Flash multimodal call → category, severity, description, department |
 | Deduplication | Haversine-based proximity check (100m radius) + Gemini semantic match (50m) |
 | Auto-Routing | Ticket routed to responsible department on creation |
-| Status Tracking | Milestone timeline — Reported → Acknowledged → In Progress → Resolved |
+| Status Tracking | Milestone timeline - Reported → Acknowledged → In Progress → Resolved |
 | SLA Escalation | Background agent flags SLA breaches and drafts escalation notes autonomously |
 
 ## Key Features
