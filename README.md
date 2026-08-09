@@ -59,7 +59,7 @@ Photo Upload → Vision Classification Agent → Deduplication Agent
 
 ## Key Features
 
-- **AI Photo Triage** - Citizen uploads a photo + GPS location; Gemini 2.5 Flash classifies category, severity, generates a description, and assigns the responsible municipal department — all in one multimodal call.
+- **AI Photo Triage** - Citizen uploads a photo + GPS location; Gemini 2.5 Flash classifies category, severity, generates a description, and assigns the responsible municipal department - all in one multimodal call.
 - **Deduplication Agent** — Before creating a new ticket, the system checks existing reports within 100m using the Haversine formula. If a same-category issue exists within 50m, Gemini confirms semantic duplication; matched reports are merged via upvote instead of creating redundant tickets — keeping the database clean.
 - **Auto-Routing & Status Timeline** — Every report is automatically routed to its department on creation, with a full milestone history (Reported → Acknowledged → In Progress → Resolved) visible per ticket.
 - **Autonomous SLA Escalation Agent** — A background agent continuously monitors open tickets against severity-based SLA thresholds (Critical: 24h, High: 3 days, Medium: 7 days, Low: 14 days). Breaching tickets are auto-flagged and Gemini generates a professional escalation note addressed to the relevant department — with zero human prompting.
