@@ -74,14 +74,14 @@ Photo Upload → Vision Classification Agent → Deduplication Agent
 | AI / Core Engine | **Google Gemini 2.5 Flash** (multimodal) via `@google/genai` SDK |
 | Build Platform | **Google AI Studio** (built and deployed) |
 | Frontend | React + TypeScript, Leaflet/OpenStreetMap for mapping |
-| Backend | Express (`server.ts`) — secure server-side proxy for Gemini calls |
+| Backend | Express (`server.ts`) - secure server-side proxy for Gemini calls |
 | Persistence | Browser local storage (demo-scope; designed for DB migration) |
 | Geolocation | Browser Geolocation API |
 | Deployment | Google Cloud Run |
 
 ## Google Technology Usage
 
-Gemini 2.5 Flash is used as the reasoning engine for **three distinct agent roles** in the same app — not a single classification call:
+Gemini 2.5 Flash is used as the reasoning engine for **three distinct agent roles** in the same app not a single classification call:
 
 1. **Vision triage** — image → category/severity/department (multimodal input)
 2. **Semantic deduplication** — comparing two natural-language descriptions for real-world equivalence
