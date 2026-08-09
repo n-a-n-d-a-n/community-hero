@@ -91,7 +91,7 @@ All Gemini calls are routed through a secure Express backend, so API keys are ne
 
 ## Impact
 
-Community Hero reduces the friction of civic reporting to a single photo, eliminates duplicate complaint noise that overwhelms municipal systems, and — critically — removes the dependency on a human dispatcher to notice when a ticket has gone stale. The escalation agent means issues don't silently disappear into a queue; the system actively re-surfaces them until resolved.
+Community Hero reduces the friction of civic reporting to a single photo, eliminates duplicate complaint noise that overwhelms municipal systems, and critically removes the dependency on a human dispatcher to notice when a ticket has gone stale. The escalation agent means issues don't silently disappear into a queue; the system actively re-surfaces them until resolved.
 
 ## Live Demo
 
