@@ -84,8 +84,8 @@ Photo Upload → Vision Classification Agent → Deduplication Agent
 Gemini 2.5 Flash is used as the reasoning engine for **three distinct agent roles** in the same app - not a single classification call:
 
 1. **Vision triage** - image → category/severity/department (multimodal input)
-2. **Semantic deduplication** — comparing two natural-language descriptions for real-world equivalence
-3. **Autonomous escalation writing** — generating contextual, policy-toned text without human drafting
+2. **Semantic deduplication** - comparing two natural-language descriptions for real-world equivalence
+3. **Autonomous escalation writing** - generating contextual, policy-toned text without human drafting
 
 All Gemini calls are routed through a secure Express backend, so API keys are never exposed client-side. The entire application was built and deployed using Google AI Studio, satisfying the core platform requirement.
 
