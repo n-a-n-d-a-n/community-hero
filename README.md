@@ -65,7 +65,7 @@ Photo Upload → Vision Classification Agent → Deduplication Agent
 - **Autonomous SLA Escalation Agent** - A background agent continuously monitors open tickets against severity-based SLA thresholds (Critical: 24h, High: 3 days, Medium: 7 days, Low: 14 days). Breaching tickets are auto-flagged and Gemini generates a professional escalation note addressed to the relevant department - with zero human prompting.
 - **Map + Feed Views** - Severity-color-coded map pins (Leaflet/OpenStreetMap) and a searchable, filterable community feed.
 - **Admin Dashboard** - Municipal-side view to track and resolve tickets by priority, with live stats (Total Reports, Critical Open, Escalated, Resolved Today).
-- **Community Upvoting** — Citizens reinforce existing reports rather than duplicating them, surfacing real community priority signals.
+- **Community Upvoting** - Citizens reinforce existing reports rather than duplicating them, surfacing real community priority signals.
 
 ## Tech Stack
 
