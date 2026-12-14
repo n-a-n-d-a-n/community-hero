@@ -6,7 +6,7 @@
 
 **Vibe2Ship Hackathon - Solo Submission by Nandan Kabra**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Built with Gemini](https://img.shields.io/badge/AI-Gemini%202.5%20Flash-4285F4)
 ![Platform](https://img.shields.io/badge/Built%20on-Google%20AI%20Studio-orange)
 ![Status](https://img.shields.io/badge/status-active-success)
@@ -99,7 +99,7 @@ Community Hero reduces the friction of civic reporting to a single photo, elimin
 
 ## License
 
-Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
+Distributed under the MIT License.
 
 ## Author
 
