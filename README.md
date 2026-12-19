@@ -26,6 +26,7 @@
 - [Architecture](#architecture)
 - [Google Technology Usage](#google-technology-usage)
 - [Impact](#impact)
+- [Local setup](#local-setup)
 - [Live Demo](#live-demo)
 - [License](#license)
 - [Author](#author)
@@ -87,11 +88,31 @@ Gemini 2.5 Flash is used as the reasoning engine for **three distinct agent role
 2. **Semantic deduplication** - comparing two natural-language descriptions for real-world equivalence
 3. **Autonomous escalation writing** - generating contextual, policy-toned text without human drafting
 
-All Gemini calls are routed through a secure Express backend, so API keys are never exposed client-side. The entire application was built and deployed using Google AI Studio, satisfying the core platform requirement.
+The Express server reads the Gemini API key from its environment. The entire application was built and deployed using Google AI Studio, satisfying the core platform requirement.
 
 ## Impact
 
 Community Hero reduces the friction of civic reporting to a single photo, eliminates duplicate complaint noise that overwhelms municipal systems, and critically removes the dependency on a human dispatcher to notice when a ticket has gone stale. The escalation agent means issues don't silently disappear into a queue; the system actively re-surfaces them until resolved.
+
+## Local setup
+
+Use Node.js 22 and npm. To check a fresh checkout without signing in or calling Gemini, run the same checks as [GitHub Actions](.github/workflows/checks.yml).
+
+```bash
+npm ci
+npm run lint
+npm run build
+```
+
+The lint script runs TypeScript in check-only mode. The build produces the browser app in `dist/` and the Express entry point at `dist/server.cjs`.
+
+### Run the app
+
+1. Copy `.env.example` to `.env` and set `GEMINI_API_KEY` on the server. Keep this file local.
+2. Use a separate Firebase test project with Google sign-in and Firestore. The client imports `firebase-applet-config.json`. Use [the example](firebase-applet-config.example.json) to prepare your local settings and keep changes to the tracked configuration out of commits. Review [the Firestore rules](firestore.rules) before testing.
+3. Run `npm run dev` and open [localhost:3000](http://localhost:3000). Use synthetic reports and sample images.
+
+[The health endpoint](http://localhost:3000/api/health) returns `{"status":"ok"}` when Express is responding. Check Firebase access and Gemini separately.
 
 ## Live Demo
 
